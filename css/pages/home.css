@@ -1,0 +1,247 @@
+/* ==========================================================
+   Hlavná stránka (index.html)
+   ========================================================== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+    padding: 4rem 0;
+    color: var(--ww-bg);
+    background-image:
+        linear-gradient(rgba(14, 77, 100, 0.45), rgba(14, 77, 100, 0.15)),
+        url("../../img/banner.jpg");
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+}
+
+.hero-eyebrow,
+.hero-title,
+.hero-text {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero-eyebrow {
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ww-accent);
+}
+
+.hero-title {
+    margin-bottom: 1rem;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 700;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.15rem;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* ==========================================================
+   Tip dňa (alert)
+   ========================================================== */
+
+.tip-section {
+    position: relative;
+    z-index: 1;
+    margin-top: -2rem;
+    margin-bottom: 3rem;
+}
+
+.tip-alert {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0;
+    padding-top: 1.1rem;
+    padding-bottom: 1.1rem;
+    border: none;
+    border-left: 5px solid var(--ww-accent);
+    border-radius: 1rem;
+    color: var(--ww-text);
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+}
+
+.tip-icon {
+    flex-shrink: 0;
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+.tip-text {
+    margin-bottom: 0;
+}
+
+.tip-text strong {
+    color: var(--ww-primary);
+}
+
+.tip-alert .btn-close {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+/* ==========================================================
+   Karusel - populárne destinácie
+   ========================================================== */
+.carousel-section {
+    margin-bottom: 4rem;
+}
+
+.carousel-section .carousel {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+}
+
+.carousel-section .carousel-item img {
+    height: 480px;
+    object-fit: cover;
+}
+
+.carousel-section .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(14, 77, 100, 0.85));
+}
+
+.carousel-section .carousel-caption {
+    z-index: 1;
+    bottom: 2.5rem;
+}
+
+.carousel-section .carousel-caption h3 {
+    font-weight: 700;
+}
+
+.carousel-section .carousel-indicators .active {
+    background-color: var(--ww-accent);
+}
+
+@media (max-width: 767.98px) {
+    .carousel-section .carousel-item img {
+        height: 260px;
+    }
+
+    .carousel-section .carousel-caption p {
+        display: none;
+    }
+}
+
+/* ==========================================================
+   Ako to funguje - karty
+   ========================================================== */
+.how-section {
+    margin-bottom: 4rem;
+}
+
+.how-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 2rem;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.how-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(14, 77, 100, 0.2);
+}
+
+.how-icon {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+.how-card h3 {
+    font-weight: 700;
+    color: var(--ww-primary);
+}
+
+.how-card ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.how-card ul li::before {
+    content: "✓";
+    margin-right: 0.5rem;
+    color: var(--ww-accent);
+}
+
+.how-card a {
+    align-self: flex-start;
+    margin-top: auto;
+    font-weight: 600;
+    color: var(--ww-secondary);
+    text-decoration: none;
+}
+
+.how-card a:hover {
+    color: var(--ww-accent);
+}
+
+/* ==========================================================
+   Tabuľka - porovnanie destinácií
+   ========================================================== */
+.table-section {
+    margin-bottom: 4rem;
+}
+
+.table-container {
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+}
+
+/* Priehľadné bunky - Bootstrap ich inak farbí farbou pozadia stránky */
+.table-container .table {
+    --bs-table-bg: transparent;
+    margin-bottom: 0;
+}
+
+.table-container thead th {
+    padding: 1rem 1.25rem;
+    color: var(--ww-bg);
+    background-color: var(--ww-primary);
+}
+
+.table-container td,
+.table-container tbody th {
+    padding: 0.9rem 1.25rem;
+}
+
+.table-container tbody th {
+    color: var(--ww-primary);
+}
+
+.budget {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.budget-off {
+    opacity: 0.25;
+}

@@ -1,0 +1,49 @@
+/* ==========================================================
+   Tlačidlá
+   ========================================================== */
+
+.btn-cta {
+    padding: 0.5rem 1.4rem;
+    border: 2px solid var(--ww-accent);
+    border-radius: 50rem;
+    font-weight: 600;
+    color: var(--ww-primary);
+    background-color: var(--ww-accent);
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+
+    /* farby pri stlačení - Bootstrap ich berie z týchto premenných */
+    --bs-btn-active-bg: var(--ww-accent-dark);
+    --bs-btn-active-color: var(--ww-primary);
+    --bs-btn-active-border-color: var(--ww-accent-dark);
+}
+
+.btn-cta:hover,
+.btn-cta:focus-visible,
+.btn-cta.active {
+    color: var(--ww-primary);
+    background-color: var(--ww-accent-dark);
+    border-color: var(--ww-accent-dark);
+    transform: translateY(-1px);
+}
+
+.btn-outline-cta {
+    padding: 0.5rem 1.4rem;
+    border: 2px solid var(--ww-bg);
+    border-radius: 50rem;
+    font-weight: 600;
+    color: var(--ww-bg);
+    background-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+
+    --bs-btn-active-bg: var(--ww-bg);
+    --bs-btn-active-color: var(--ww-primary);
+    --bs-btn-active-border-color: var(--ww-bg);
+}
+
+.btn-outline-cta:hover,
+.btn-outline-cta:focus-visible {
+    color: var(--ww-primary);
+    background-color: var(--ww-bg);
+    border-color: var(--ww-bg);
+    transform: translateY(-1px);
+}

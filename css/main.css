@@ -1,0 +1,24 @@
+/* ==========================================================
+   Farebná paleta „Oceán a západ slnka" a spoločné štýly webu.
+   Štýly komponentov sú v priečinku css/components/.
+   ========================================================== */
+:root {
+    --ww-primary:   #0E4D64;  /* tmavá tyrkysová - hlavička, nadpisy */
+    --ww-secondary: #137C8B;  /* morská modrá - odkazy, ikony */
+    --ww-accent:    #F28C6B;  /* koralová - tlačidlá, akcenty */
+    --ww-accent-dark: #E0704E;/* koralová pri prejdení myšou */
+    --ww-bg:        #FAF6F0;  /* piesková - pozadie stránky */
+    --ww-text:      #1F2933;  /* grafitová - hlavný text */
+
+    /* farby a písmo odovzdávame Bootstrapu */
+    --bs-body-bg: var(--ww-bg);
+    --bs-body-color: var(--ww-text);
+    --bs-body-font-family: "Poppins", system-ui, sans-serif;
+    --bs-link-color-rgb: 19, 124, 139;
+}
+
+.section-title {
+    margin-bottom: 1.25rem;
+    font-weight: 700;
+    color: var(--ww-primary);
+}

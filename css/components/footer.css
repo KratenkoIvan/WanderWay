@@ -1,0 +1,92 @@
+/* ==========================================================
+   Pätička
+   ========================================================== */
+.footer {
+    background-color: var(--ww-primary);
+    box-shadow: 0 -2px 12px rgba(14, 77, 100, 0.25);
+    padding: 3rem 0 1.5rem;
+    color: var(--ww-bg);
+}
+
+.footer .footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.footer .footer-brand:hover {
+    color: var(--ww-bg);
+}
+
+.footer .footer-brand img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.4s ease;
+}
+
+.footer .footer-brand:hover img {
+    transform: rotate(-20deg);
+}
+
+.footer .footer-title {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.footer .footer-text {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.footer a {
+    color: var(--ww-bg);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: var(--ww-accent);
+}
+
+.footer .footer-stats {
+    margin-bottom: 0;
+}
+
+.footer .footer-stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.2rem 0;
+}
+
+.footer .footer-stat dt {
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.footer .footer-stat dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.footer .footer-contacts {
+    margin-bottom: 0;
+    line-height: 1.9;
+}
+
+.footer .footer-copy {
+    margin-top: 2rem;
+    margin-bottom: 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(250, 246, 240, 0.2);
+    font-size: 0.875rem;
+    opacity: 0.75;
+}

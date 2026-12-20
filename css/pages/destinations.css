@@ -1,0 +1,350 @@
+/* ==========================================================
+   Stránka destinácií (destinations.html)
+   ========================================================== */
+
+.destinations-header {
+    background: linear-gradient(to right, var(--ww-primary), var(--ww-secondary));
+    padding: 3.5rem 0;
+    color: var(--ww-bg);
+    margin-bottom: 2.5rem;
+}
+
+.destinations-eyebrow {
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ww-accent);
+}
+
+.destinations-title {
+    margin-bottom: 1rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+}
+
+.destinations-text {
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* ==========================================================
+   Filtre a vyhľadávanie
+   ========================================================== */
+.filters-section {
+    margin-bottom: 1.5rem;
+}
+
+.filters-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-box {
+    width: 280px;
+}
+
+.search-box .form-control {
+    padding: 0.5rem 1.1rem;
+    border: 1px solid var(--ww-secondary);
+    border-radius: 50rem;
+}
+
+/* Tyrkysový rámik pri písaní namiesto modrého z Bootstrapu */
+.search-box .form-control:focus {
+    border-color: var(--ww-primary);
+    box-shadow: 0 0 0 0.2rem rgba(19, 124, 139, 0.25);
+}
+
+.region-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.btn-filter {
+    padding: 0.4rem 1.1rem;
+    border: 1px solid var(--ww-secondary);
+    border-radius: 50rem;
+    font-weight: 500;
+    color: var(--ww-primary);
+    background-color: #fff;
+
+    /* farby pri stlačení a pri zvolenom filtri - Bootstrap ich berie z týchto premenných */
+    --bs-btn-active-bg: var(--ww-primary);
+    --bs-btn-active-color: var(--ww-bg);
+    --bs-btn-active-border-color: var(--ww-primary);
+    --bs-btn-focus-shadow-rgb: 19, 124, 139;
+}
+
+.btn-filter:hover {
+    color: var(--ww-primary);
+    background-color: #fff;
+    border-color: var(--ww-primary);
+}
+
+.btn-filter.active,
+.btn-filter.active:hover {
+    color: var(--ww-bg);
+    background-color: var(--ww-primary);
+    border-color: var(--ww-primary);
+}
+
+.results-count {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    color: var(--ww-text);
+    opacity: 0.7;
+}
+
+@media (max-width: 767.98px) {
+    .search-box {
+        width: 100%;
+    }
+}
+
+/* ==========================================================
+   Mriežka kariet
+   ========================================================== */
+.cards-section {
+    margin-bottom: 4rem;
+}
+
+.dest-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dest-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(14, 77, 100, 0.2);
+}
+
+.dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.dest-badge {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    background-color: rgba(14, 77, 100, 0.85);
+    color: var(--ww-bg);
+    border-radius: 50rem;
+    padding: 0.25rem 0.75rem;
+}
+
+.dest-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.dest-body h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--ww-primary);
+    margin-bottom: 0.25rem;
+}
+
+.dest-country {
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--ww-secondary);
+    font-weight: 500;
+}
+
+.dest-text {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.dest-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.button-visited,
+.button-wishlist {
+    flex: 1;
+    padding: 0.4rem;
+    border: 1px solid var(--ww-secondary);
+    border-radius: 50rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--ww-primary);
+    background-color: #fff;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.button-visited:hover,
+.button-wishlist:hover {
+    border-color: var(--ww-primary);
+}
+
+.button-visited.is-active {
+    color: var(--ww-bg);
+    background-color: var(--ww-secondary);
+    border-color: var(--ww-secondary);
+}
+
+.button-wishlist.is-active {
+    color: var(--ww-primary);
+    background-color: var(--ww-accent);
+    border-color: var(--ww-accent);
+}
+
+.btn-icon {
+    font-size: 1.1em;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.button-visited .btn-icon {
+    color: var(--ww-secondary);
+}
+
+.button-wishlist .btn-icon {
+    font-size: 1.25em;
+    color: var(--ww-accent-dark);
+}
+
+.button-visited.is-active .btn-icon,
+.button-wishlist.is-active .btn-icon {
+    color: inherit;
+}
+
+.no-results {
+    padding: 2rem 0;
+    text-align: center;
+    opacity: 0.7;
+}
+
+
+/* ==========================================================
+   Môj zoznam (My journey) - prehľad navštívených a vysnívaných miest
+   ========================================================== */
+.journey-section {
+    margin-bottom: 4rem;
+    scroll-margin-top: 6rem;
+}
+
+.journey-text {
+    margin-bottom: 1.5rem;
+    opacity: 0.8;
+}
+
+.journey-card {
+    padding: 2rem;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(14, 77, 100, 0.15);
+}
+
+.journey-progress {
+    margin-bottom: 2rem;
+}
+
+.journey-progress-text {
+    margin-bottom: 0.5rem;
+}
+
+.journey-progress-text strong {
+    color: var(--ww-primary);
+}
+
+/* Farby a výšku pásika meníme cez premenné Bootstrapu */
+.journey-progress .progress {
+    --bs-progress-height: 0.75rem;
+    --bs-progress-bg: rgba(19, 124, 139, 0.15);
+    --bs-progress-border-radius: 50rem;
+}
+
+.journey-progress .progress-bar {
+    background: linear-gradient(to right, var(--ww-secondary), var(--ww-primary));
+}
+
+.journey-list-title {
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 2px solid rgba(19, 124, 139, 0.2);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--ww-primary);
+}
+
+.journey-list-title span {
+    font-weight: 500;
+    opacity: 0.6;
+}
+
+.journey-list {
+    max-height: 18rem;
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.journey-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(14, 77, 100, 0.1);
+}
+
+.journey-list li:last-child {
+    border-bottom: none;
+}
+
+.journey-country {
+    font-size: 0.85rem;
+    color: var(--ww-secondary);
+}
+
+.journey-empty {
+    margin: 0;
+    font-size: 0.9rem;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+/* Bootstrap tlačidlo prefarbené do palety webu */
+.journey-reset {
+    margin-top: 2rem;
+    padding: 0.4rem 1.1rem;
+    border-radius: 50rem;
+    --bs-btn-color: var(--ww-primary);
+    --bs-btn-border-color: var(--ww-secondary);
+    --bs-btn-hover-color: var(--ww-bg);
+    --bs-btn-hover-bg: var(--ww-primary);
+    --bs-btn-hover-border-color: var(--ww-primary);
+    --bs-btn-active-color: var(--ww-bg);
+    --bs-btn-active-bg: var(--ww-primary);
+    --bs-btn-active-border-color: var(--ww-primary);
+    --bs-btn-focus-shadow-rgb: 19, 124, 139;
+}
+
+@media (max-width: 575.98px) {
+    .journey-card {
+        padding: 1.25rem;
+    }
+}

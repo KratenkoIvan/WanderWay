@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wanderway">
+    <!-- kruh – základ loga -->
+    <circle cx="32" cy="32" r="30" fill="#137C8B"/>
+    <circle cx="32" cy="32" r="24" fill="none" stroke="#FAF6F0" stroke-width="2" opacity="0.6"/>
+    <!-- značky svetových strán -->
+    <g stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round">
+        <line x1="32" y1="5" x2="32" y2="10"/>
+        <line x1="32" y1="54" x2="32" y2="59"/>
+        <line x1="5" y1="32" x2="10" y2="32"/>
+        <line x1="54" y1="32" x2="59" y2="32"/>
+    </g>
+    <!-- strelka kompasu -->
+    <g transform="rotate(40 32 32)">
+        <polygon points="32,12 39,32 25,32" fill="#F28C6B"/>
+        <polygon points="32,52 39,32 25,32" fill="#FAF6F0"/>
+    </g>
+    <circle cx="32" cy="32" r="3.5" fill="#0E4D64"/>
+</svg>
